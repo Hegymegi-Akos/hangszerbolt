@@ -2,8 +2,6 @@ import { BrowserRouter as Router, NavLink, Routes, Route } from "react-router-do
 import { InstrumentListPage } from "./InstrumentListPage";
 import { InstrumentSinglePage } from "./InstrumentSinglePage";
 import { InstrumentCreatePage } from "./InstrumentCreatePage";
-import { InstrumentModPage } from "./InstrumentModPage";
-import { InstrumentDelPage } from "./InstrumentDelPage";
 import './App.css';
 
 export const App = () => {
@@ -32,8 +30,6 @@ export const App = () => {
         <Route path="/" exact element={<InstrumentListPage />} />
         <Route path="/instruments/:instrumentId" exact element={<InstrumentSinglePage />} />
         <Route path="/uj-hangszer" exact element={<InstrumentCreatePage />} />
-        <Route path="/mod-instrument/:instrumentId" exact element={<InstrumentModPage />} />
-        <Route path="/del-instrument/:instrumentId" exact element={<InstrumentDelPage />} />
       </Routes>
     </Router>
   );

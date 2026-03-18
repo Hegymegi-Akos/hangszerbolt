@@ -45,10 +45,6 @@ export const InstrumentSinglePage = () => {
                         <NavLink to={"/"}>
                             <i className="bi bi-arrow-left-circle fs-4"></i>
                         </NavLink>
-                        &nbsp;&nbsp;&nbsp;
-                        <NavLink to={"/mod-instrument/" + instrument.id}>
-                            <i className="bi bi-pencil-square fs-4"></i>
-                        </NavLink>
                     </div>
                 </div>
             )}

@@ -40,14 +40,6 @@ export const InstrumentListPage = () => {
                                             src={instrument.imageURL || "https://placehold.co/400x800"}
                                         />
                                     </NavLink>
-                                    <br /><br />
-                                    <NavLink to={"/mod-instrument/" + instrument.id}>
-                                        <i className="bi bi-pencil-square fs-5"></i>
-                                    </NavLink>
-                                    &nbsp;&nbsp;&nbsp;
-                                    <NavLink to={"/del-instrument/" + instrument.id}>
-                                        <i className="bi bi-trash3 fs-5 text-danger"></i>
-                                    </NavLink>
                                 </div>
                             </div>
                         ))}
